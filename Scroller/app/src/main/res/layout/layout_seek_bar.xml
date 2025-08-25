@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/seek_bar_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:paddingTop="8dp">
+
+    <SeekBar
+        android:id="@+id/seek_bar"
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:layout_gravity="bottom"
+        android:maxHeight="1dp"
+        android:minHeight="1dp"
+        android:progressDrawable="@drawable/progress_white"
+        android:thumb="@null"
+        android:background="@android:color/transparent"/>
+
+    <TextView
+        android:id="@+id/time_hint_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|top"
+        android:text="00:00 / 00:00"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+		android:textStyle="bold"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="8dp"
+        android:background="#00000000"
+        android:visibility="gone"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+</FrameLayout>

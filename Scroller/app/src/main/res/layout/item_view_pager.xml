@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    
+    <com.android.scroller.FullWindowVideoView
+        android:id="@+id/video_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="false"
+        android:focusable="false"
+        android:layout_centerInParent="true"/>
+    
+    <ImageView
+        android:id="@+id/img_play"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@drawable/btn_ic_play"
+        android:clickable="false"
+        android:focusable="false"
+        android:tint="#f2f2f2"
+        android:alpha="0"
+        android:layout_centerInParent="true"/>
+
+</RelativeLayout>
